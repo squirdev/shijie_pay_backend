@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nạp Thẻ</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="line-header"></div>
+      <div class="line-title">
+        <div class="right-line"></div>
+        <div class="amount">
+          <label for="amount">Số tiền:</label>
+          <span id="amount">100,000</span>
+        </div>
+      </div>
+      <div class="line-title">
+        <div class="right-line"></div>
+        <div class="amount">
+          <label for="amount">Chọn nhà mạng:</label>
+        </div>
+      </div>
+
+      <div class="network-selection">
+        <img src="viettel.jpg" alt="Viettel" id="viettel" />
+        <img src="mobifone.png" alt="Mobifone" id="mobifone" />
+        <img src="vietnamobile.png" alt="Vietnamobile" id="vietnamobile" />
+        <img src="vinaphone.png" alt="Vinaphone" id="vinaphone" />
+      </div>
+
+      <div class="line-title line-title-three">
+        <div class="right-line"></div>
+        <div class="amount">
+          <label for="amount">Nhập nội dung thẻ cào</label>
+        </div>
+      </div>
+
+      <form id="cardForm" class="card-details">
+        <div class="form-group">
+          <label for="serialNumber">Số Seri</label>
+          <div class="box-input">
+            <input
+              type="text"
+              id="serialNumber"
+              name="serialNumber"
+              placeholder="Số Seri"
+            />
+            <span class="error" id="serialError">* Hãy nhập số Seri</span>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="cardNumber">Số Thẻ Cào</label>
+          <div class="box-input">
+            <input
+              type="text"
+              id="cardNumber"
+              name="cardNumber"
+              placeholder="Số Thẻ Cào"
+            />
+            <span class="error" id="cardError">* Hãy nhập số thẻ</span>
+          </div>
+        </div>
+        <button type="button" id="submitBtn">Nạp thẻ</button>
+      </form>
+    </div>
+
+    <script src="index.js"></script>
+  </body>
+</html>

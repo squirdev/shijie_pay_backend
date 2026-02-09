@@ -1,0 +1,163 @@
+body {
+  background-color: #f0f0f0;
+  margin: 0;
+  padding: 20px;
+  box-sizing: border-box;
+  font-family: "Roboto", sans-serif;
+}
+
+.container {
+  width: 100%;
+  max-width: 992px;
+  margin: auto;
+  background-color: white;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  border-radius: 10px;
+  overflow: hidden;
+}
+.line-header {
+  width: 100%;
+  height: 45px;
+  background: linear-gradient(#7733a4, #9f3681);
+  margin-bottom: 10px;
+}
+.line-title {
+  display: flex;
+  align-items: center;
+  margin: 0px 10px 10px 10px;
+}
+.right-line {
+  height: 36.4px;
+  width: 5px;
+  background-color: #283098;
+}
+.amount {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  background: linear-gradient(#f6f6f6, #dbdbdb);
+  padding: 7px 12px;
+}
+
+.amount label {
+  font-size: 20px;
+}
+
+.amount span {
+  font-size: 20px;
+  font-weight: bold;
+  margin-left: 20px;
+}
+.network-selection {
+  display: flex;
+  justify-content: center;
+}
+.network-selection img {
+  width: 15%;
+  margin: 10px;
+  padding: 5px 10px;
+  cursor: pointer;
+  border: 2px solid transparent;
+  border-radius: 5px;
+  object-fit: contain;
+}
+.network-selection img.selected {
+  border-color: #c6aec4;
+}
+
+.line-title-three {
+  margin-top: 15px;
+}
+.network-selection img:hover {
+  border-color: #c6aec4;
+}
+
+.card-details {
+  margin-top: 25px;
+  width: 65%;
+  margin: 0 auto;
+  padding-top: 30px;
+}
+
+.card-details label {
+  font-size: 20px;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.form-group {
+  margin: 0 auto;
+  margin-bottom: 15px;
+  display: flex;
+  width: 85%;
+}
+
+.form-group label {
+  display: inline-block;
+  margin-bottom: 0px;
+  min-width: 150px;
+  margin-top: 8px;
+}
+
+.form-group input {
+  width: calc(100% - 20px);
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  outline: unset;
+  font-size: 16px;
+}
+.box-input {
+  width: 100%;
+}
+.error {
+  color: red;
+  font-size: 12px;
+  display: none;
+  margin-top: 10px;
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  background: linear-gradient(#5630c2, #a03685);
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 24px;
+  cursor: pointer;
+  margin-bottom: 25px;
+  margin-top: 15px;
+}
+
+@media (max-width: 768px) {
+  .amount label,
+  .amount span,
+  .card-details label {
+    font-size: 17px;
+  }
+  .line-header {
+    height: 40px;
+  }
+  .right-line {
+    height: 34px;
+  }
+  .network-selection {
+    flex-wrap: wrap;
+  }
+  .network-selection img {
+    width: 25%;
+  }
+  .card-details {
+    width: 90%;
+  }
+  .form-group input {
+    font-size: 15px;
+  }
+  button {
+    font-size: 18px;
+  }
+  .form-group label {
+    min-width: 105px;
+  }
+}
